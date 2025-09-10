@@ -1,0 +1,200 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://localhost:8158/__unsaved_file__
+Subject: Priya M | Portfolio
+Date: Wed, 10 Sep 2025 10:08:45 -0000
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--EmFbHbEdOM8D7wvSVD4E2aJdabWnZuHh7G9AFok2mF----"
+
+
+------MultipartBoundary--EmFbHbEdOM8D7wvSVD4E2aJdabWnZuHh7G9AFok2mF----
+Content-Type: text/html
+Content-ID: <frame-99D6202CDF81D164EE8B693E5503833A@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://localhost:8158/__unsaved_file__
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-7f787b98-bf92-447e-80e6-bb12d285cb23@mhtml.blink" />
+  
+  <title>Priya M | Portfolio</title>
+  
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav>
+    <a href="http://localhost:8158/__unsaved_file__#about">About</a>
+    <a href="http://localhost:8158/__unsaved_file__#education">Education</a>
+    <a href="http://localhost:8158/__unsaved_file__#skills">Skills</a>
+    <a href="http://localhost:8158/__unsaved_file__#experience">Experience</a>
+    <a href="http://localhost:8158/__unsaved_file__#project">Project</a>
+    <a href="http://localhost:8158/__unsaved_file__#hobbies">Hobbies</a>
+    <a href="http://localhost:8158/__unsaved_file__#contact">Contact</a>
+  </nav>
+
+  <!-- Side Navigation -->
+  <div class="sidenav">
+    <a href="http://localhost:8158/__unsaved_file__#about">A</a>
+    <a href="http://localhost:8158/__unsaved_file__#education">E</a>
+    <a href="http://localhost:8158/__unsaved_file__#skills">S</a>
+    <a href="http://localhost:8158/__unsaved_file__#experience">X</a>
+    <a href="http://localhost:8158/__unsaved_file__#project">P</a>
+    <a href="http://localhost:8158/__unsaved_file__#hobbies">H</a>
+    <a href="http://localhost:8158/__unsaved_file__#contact">C</a>
+  </div>
+
+  <header>
+    <h1>Priya M</h1>
+    <p>BCA Student | Arcot Sri Mahalakshmi Women's College, Villapakkam</p>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>Hello! I am <strong>Priya M</strong>, a BCA student at Arcot Sri Mahalakshmi Women's College, Villapakkam under Thiruvalluvar University. I love exploring technology, creativity, and problem-solving.</p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <ul>
+        <li><strong>BCA</strong> – Arcot Sri Mahalakshmi Women's College, Villapakkam</li>
+        <li><strong>Higher Secondary</strong> – [Your School Name]</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card grid">
+      <div>✨ C, Java, Python</div>
+      <div>✨ Web Designing (HTML, CSS, JS)</div>
+      <div>✨ Communication</div>
+      <div>✨ Teamwork</div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+      <p>💼 Fresher – Actively learning and gaining practical knowledge through projects and coursework.</p>
+    </div>
+  </section>
+
+  <!-- Project -->
+  <section id="project">
+    <h2>Projects</h2>
+    <div class="card">
+      <ul>
+        <li>🌐 Portfolio Website – Created using HTML, CSS, and JavaScript</li>
+        <li>📊 Mini Project – [Add your project here]</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Hobbies -->
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <div class="card grid">
+      <div>🎨 Drawing</div>
+      <div>🌱 Planting</div>
+      <div>🎤 Singing</div>
+      <div>🌍 Traveling</div>
+      <div>📖 Reading</div>
+      <div>✍️ Writing</div>
+      <div>🎧 Learning</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+      <p>📧 Email: <a href="mailto:priyamani1389@gmail.com">priyamani1389@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Priya M | Portfolio</p>
+  </footer>
+
+
+</body></html>
+------MultipartBoundary--EmFbHbEdOM8D7wvSVD4E2aJdabWnZuHh7G9AFok2mF----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-7f787b98-bf92-447e-80e6-bb12d285cb23@mhtml.blink
+
+@charset "utf-8";
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap");
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; font-family: Poppins, sans-serif; }
+
+body { background: linear-gradient(135deg, rgb(255, 236, 210), rgb(252, 182, 159)); color: rgb(51, 51, 51); scroll-behavior: smooth; line-height: 1.6; }
+
+nav { position: fixed; top: 0px; left: 0px; width: 100%; background: rgba(255, 255, 255, 0.8); display: flex; justify-content: center; gap: 25px; padding: 15px; backdrop-filter: blur(10px); z-index: 1000; }
+
+nav a { text-decoration: none; color: rgb(68, 68, 68); font-weight: 500; position: relative; transition: color 0.3s ease 0s; }
+
+nav a::after { content: ""; position: absolute; bottom: -5px; left: 0px; width: 0%; height: 2px; background: rgb(247, 108, 108); transition: width 0.3s ease 0s; }
+
+nav a:hover { color: rgb(247, 108, 108); }
+
+nav a:hover::after { width: 100%; }
+
+.sidenav { position: fixed; top: 50%; left: 10px; transform: translateY(-50%); display: flex; flex-direction: column; gap: 15px; z-index: 1000; }
+
+.sidenav a { background: rgb(255, 255, 255); color: rgb(247, 108, 108); padding: 10px; border-radius: 50%; text-align: center; font-size: 14px; text-decoration: none; box-shadow: rgba(0, 0, 0, 0.2) 0px 3px 8px; transition: transform 0.3s ease 0s, background 0.3s ease 0s; }
+
+.sidenav a:hover { transform: scale(1.1); background: rgb(247, 108, 108); color: rgb(255, 255, 255); }
+
+header { text-align: center; padding: 120px 20px 60px; }
+
+header h1 { font-size: 3rem; color: rgb(34, 34, 34); }
+
+header p { font-size: 1.2rem; color: rgb(85, 85, 85); }
+
+section { padding: 80px 20px; max-width: 900px; margin: auto; }
+
+section h2 { text-align: center; font-size: 2rem; margin-bottom: 25px; color: rgb(34, 34, 34); position: relative; }
+
+section h2::after { content: ""; display: block; width: 60px; height: 3px; background: rgb(247, 108, 108); margin: 8px auto 0px; border-radius: 2px; }
+
+.card { background: white; padding: 20px; margin: 15px 0px; border-radius: 15px; box-shadow: rgba(0, 0, 0, 0.1) 0px 5px 15px; transition: transform 0.3s ease 0s; }
+
+.card:hover { transform: scale(1.05); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+
+footer { text-align: center; padding: 20px; background: linear-gradient(135deg, rgb(247, 108, 108), rgb(252, 182, 159)); color: rgb(255, 255, 255); }
+------MultipartBoundary--EmFbHbEdOM8D7wvSVD4E2aJdabWnZuHh7G9AFok2mF----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLDz8Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLDz8Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLDz8Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLCz7Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLCz7Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--EmFbHbEdOM8D7wvSVD4E2aJdabWnZuHh7G9AFok2mF------
